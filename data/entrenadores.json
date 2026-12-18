@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ent-001",
+    "nombre": "Ash Ketchum",
+    "telefono": "+56911111111",
+    "correo": "ash@pallet.town",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-002",
+    "nombre": "Misty Waterflower",
+    "telefono": "+56922222222",
+    "correo": "misty@cerulean.gym",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-003",
+    "nombre": "Brock Slate",
+    "telefono": "+56933333333",
+    "correo": "brock@pewter.gym",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-1f4568",
+    "nombre": "Gary",
+    "telefono": "+56945345600",
+    "correo": "entrenador@pokedex.com",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-ce2e90",
+    "nombre": "Rojo",
+    "telefono": "+5690009554",
+    "correo": "entrenador@pokedex.com",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-155cdf",
+    "nombre": "Sabrina",
+    "telefono": "+56943322315",
+    "correo": "sabrinagym@pkm.com",
+    "licencia_oficial": true
+  },
+  {
+    "id": "ent-100d4d",
+    "nombre": "Dani",
+    "telefono": "+5696757604",
+    "correo": "daniuwu@gmail.com",
+    "licencia_oficial": true
+  }
+]
