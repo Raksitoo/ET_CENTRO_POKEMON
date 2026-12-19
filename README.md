@@ -14,3 +14,4 @@ python -m src.centropkmn
 # Ejecutar demo de prueba multi-sede en consola
 python -m src.centropkmn.demo
 ```
+.
